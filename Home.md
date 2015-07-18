@@ -45,9 +45,6 @@ space.
 
 **Layout** (`_layout`): This defines the horizontal position of the component in the block that contains it. This property is set when the component is being added to the block. When `Add to left` or `Add to right` is selected, another component can occupy the space next to it. If `Add` is selected, the component spans the width of the containing block.
 
-Further settings for this component are:
-
-**Mobile only body text** (`mobileBody`): This body text is displayed on mobile devices when this component turns into a Narrative. It replaces Body.
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
