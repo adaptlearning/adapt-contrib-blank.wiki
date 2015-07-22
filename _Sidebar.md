@@ -18,7 +18,7 @@
   * [Assessment Results](https://github.com/adaptlearning/adapt-contrib-assessmentResults)  
   * [Blank](https://github.com/adaptlearning/adapt-contrib-blank) 
     * [Wiki Home](https://github.com/adaptlearning/adapt-contrib-blank/wiki)  
-    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-blank/Usage-and-Tips)  
+    * [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-blank/wiki/Usage-and-Tips)  
   * [Bookmarking](https://github.com/adaptlearning/adapt-contrib-bookmarking)  
   * [Box Menu](https://github.com/adaptlearning/adapt-contrib-boxmenu)     
   * [Graphic](https://github.com/adaptlearning/adapt-contrib-graphic)    
