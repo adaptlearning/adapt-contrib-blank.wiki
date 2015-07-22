@@ -1,9 +1,10 @@
 #adapt-contrib-blank
 
 **Blank** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
-Primary description.
 
-<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/blank01.png" alt="Blank in action" alt="Blank in action">
+<img src="https://github.com/adaptlearning/documentation/blob/master/04_wiki_assets/plug-ins/images/blank01.png" alt="Blank in action" alt="Blank in action">  
+
+The **Blank** component's purpose is to maintain a blank area among other visible components.
 
 Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-blank/wiki/Usage-and-Tips)
 
