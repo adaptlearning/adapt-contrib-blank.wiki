@@ -6,7 +6,7 @@
 
 The **Blank** component's purpose is to maintain a blank area among other visible components.
 
-Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-blank/wiki/Usage-and-Tips)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-blank/wiki/Usage-and-Tips)
 
 ##Installation
 
