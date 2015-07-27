@@ -1,4 +1,4 @@
-#adapt-contrib-blank
+#Blank
 
 **Blank** is a *presentation component* bundled with the [Adapt framework](https://github.com/adaptlearning/adapt_framework).  
 
