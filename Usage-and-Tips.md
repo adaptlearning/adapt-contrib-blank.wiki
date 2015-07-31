@@ -1,6 +1,3 @@
-##Usage  
-Bullets describing situations **Blank** is good at addressing. 
-
 ###Layouts
 Single span.
 
