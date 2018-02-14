@@ -1,10 +1,10 @@
-###Layouts
+### Layouts
 Single span.
 
-###Mobile fall-back
+### Mobile fall-back
 The **Blank** component (or the article/block background graphic) is not rendered by default on a mobile.  
 
-##Tips
+## Tips
 
 Here are some techniques for getting the most from **Blank**:  
  
